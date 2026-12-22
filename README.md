@@ -22,7 +22,7 @@
 
 <h4 align="center">Also Worked With / Familiar With</h4>
 <p align="center">
-  <em>Technologies I've previously used or worked with in past projects and learning exercises.</em>
+  <em>Tools and technologies I've briefly explored or have basic familiarity with from past coursework and projects.</em>
 </p>
 
 <p align="center">
