@@ -42,7 +42,7 @@
 ### GPM – Graduation Projects Management System
 
 <p align="center">
-  <img src="./Screenshot%20(504).png" alt="GPM Preview" width="800">
+  <img src="./GPM%20main.png" alt="GPM Preview" width="800">
 </p>
 
 A web-based platform that replaces paper-based processes with a digital system for managing university graduation projects.
