@@ -1,70 +1,36 @@
-
-# Hi, I'm Mohsen Al-Hamed
+Hi 👋, I'm Mohsen Al-Hamed
+Backend .NET Developer
 
 An IT graduate from Hadhramout University. I always strive to improve my programming skills and expand my knowledge in the field.
 
-## Interests
+🎯 Interests: Backend, Web & API Development, Database Design, Software Engineering
+💬 Ask me about ASP.NET Core Web API
+📫 How to reach me: mohsen.abubakr.alhamed@gmail.com
+🔗 LinkedIn: Mohsen Al-Hamed
+Languages And Tools 🛠️
 
-- Backend Development
-- Web Development
-- API Development
-- Database Design
-- Software Engineering
+Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image
 
-## Technologies & Tools
+Concepts: Object-Oriented Programming (OOP), ERD, Relational Schema
 
-**Programming Languages**
-- C++
-- C#
-- Python
-
-**Programming Concepts**
-- Object-Oriented Programming (OOP)
-
-**Database**
-- Microsoft SQL Server
-- ERD
-- Relational Schema
-
-**Web Technologies**
-- HTML
-- CSS
-
-**Backend Technologies**
-- ASP.NET Core Web API
-- Entity Framework Core
-
-**Tools & Version Control**
-- Visual Studio
-- Git
-- GitHub
-
-## Featured Project
-
-### GPM – Graduation Projects Management System
+🚀 Featured Project
+GPM – Graduation Projects Management System
 
 A web-based platform that replaces paper-based processes with a digital system for managing university graduation projects.
 
-**Problem Solved:**
+Problem Solved: Traditional paper-based procedures made graduation project management difficult. GPM provides a centralized digital platform to manage the entire project lifecycle, including proposal submission, team formation, supervisor assignment, progress tracking, evaluation, and archiving.
 
-Traditional paper-based procedures made graduation project management difficult. GPM provides a centralized digital platform to manage the entire project lifecycle, including proposal submission, team formation, supervisor assignment, progress tracking, evaluation, and archiving.
+Team Contributions:
 
-**Team Contributions:**
-- Requirements Analysis
-- Use Case and Class Diagram Design
-- Backend Development
-- Database Integration
+Requirements Analysis
+Use Case and Class Diagram Design
+Backend Development
+Database Integration
 
-**Technologies Used:**
+Technologies Used: ASP.NET Core Web API, Entity Framework Core, SQL Server, React, Git, GitHub, JWT Authentication, and Feature-Based Architecture.
 
-ASP.NET Core Web API, Entity Framework Core, SQL Server, React, Git, GitHub, JWT Authentication, and Feature-Based Architecture.
+🌐 Live Demo
 
-**Live Demo:** https://gpm-flame.vercel.app/
-
-## Connect with Me
-
-- LinkedIn: [https://www.linkedin.com/in/mohsen-al-hamed-56a11a450/]
-- Email: [mohsen.abubakr.alhamed@gmail.com]
 
 
 <!--
