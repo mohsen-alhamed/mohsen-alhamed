@@ -16,16 +16,10 @@
 <p align="center">
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge" alt="C#">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/OOP-444444?style=for-the-badge" alt="OOP">
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="Microsoft SQL Server">
-  <img src="https://img.shields.io/badge/ERD-336791?style=for-the-badge" alt="ERD">
-  <img src="https://img.shields.io/badge/Relational_Schema-336791?style=for-the-badge" alt="Relational Schema">
   <img src="https://img.shields.io/badge/ASP.NET_Core_Web_API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core Web API">
   <img src="https://img.shields.io/badge/Entity_Framework_Core-6C3483?style=for-the-badge" alt="Entity Framework Core">
   <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge" alt="Visual Studio">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </p>
 
 ---
