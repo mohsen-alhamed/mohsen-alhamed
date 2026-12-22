@@ -3,7 +3,7 @@
 ### Backend Developer
 
 - 🎓 IT graduate from **Hadhramout University**
-- 🌱 I'm currently focusing on **software development**, especially **backend development**
+- 🌱 I'm currently focusing on **backend development**, diving deep into **ADO.NET** and database connectivity with C#
 - 🚀 I always strive to improve my skills and expand my knowledge in the field
 - 💡 Interests: **Backend, Web & API Development, Database Design, Software Engineering**
 - 📫 How to reach me: **mohsen.abubakr.alhamed@gmail.com**
@@ -18,6 +18,18 @@
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge" alt="C#">
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="Microsoft SQL Server">
   <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge" alt="Visual Studio">
+</p>
+
+<h4 align="center">Also Worked With / Familiar With</h4>
+<p align="center">
+  <em>Technologies I've previously used or worked with in past projects and learning exercises.</em>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core">
+  <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
 </p>
 
 ---
