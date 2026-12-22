@@ -1,4 +1,4 @@
-# Hi, I'm Mohsen Al-Hamed
+# Hi 👋, I'm Mohsen Al-Hamed
 
 ### Backend Developer
 
@@ -18,9 +18,11 @@
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge" alt="C#">
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="Microsoft SQL Server">
   <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge" alt="Visual Studio">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </p>
 
-<h4 align="center">Also Worked With / Familiar With</h4>
+<h4 align="center">Basic Familiarity / Previously Explored</h4>
 <p align="center">
   <em>Tools and technologies I've briefly explored or have basic familiarity with from past coursework and projects.</em>
 </p>
@@ -39,6 +41,10 @@
 
 ### GPM – Graduation Projects Management System
 
+<p align="center">
+  <img src="./Screenshot%20(504).png" alt="GPM Preview" width="800">
+</p>
+
 A web-based platform that replaces paper-based processes with a digital system for managing university graduation projects.
 
 **Problem Solved:** Traditional paper-based procedures made graduation project management difficult. GPM provides a centralized digital platform to manage the entire project lifecycle, including proposal submission, team formation, supervisor assignment, progress tracking, evaluation, and archiving.
@@ -51,7 +57,7 @@ A web-based platform that replaces paper-based processes with a digital system f
 
 **Technologies Used:** ASP.NET Core Web API, Entity Framework Core, SQL Server, React, Git, GitHub, JWT Authentication, and Feature-Based Architecture.
 
-🌐 **[Live Demo](https://gpm-flame.vercel.app/)**
+🌐 **[Live Demo](https://gpm-flame.vercel.app/)** | 🔒 *Source code is private*
 
 ## 📚 Learning & Practice Projects
 
