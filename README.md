@@ -1,4 +1,4 @@
-# Hi 👋, I'm Mohsen Al-Hamed
+# Hi, I'm Mohsen Al-Hamed
 
 ### Backend Developer
 
