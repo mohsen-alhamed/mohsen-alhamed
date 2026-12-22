@@ -1,6 +1,6 @@
 # Hi 👋, I'm Mohsen Al-Hamed
 
-### Backend .NET Developer
+### Backend Developer
 
 - 🎓 IT graduate from **Hadhramout University**
 - 🌱 I'm currently focusing on **software development**, especially **backend development**
